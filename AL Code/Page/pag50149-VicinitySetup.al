@@ -28,6 +28,10 @@ page 50149 "Vicinity Setup"
                     ApplicationArea = All;
 
                 }
+                field("Item Template"; Rec."Item Template Code")
+                {
+                    ApplicationArea = All;
+                }
                 field("Gen. Bus. Posting Group"; Rec."Gen. Bus. Posting Group")
                 {
                     ApplicationArea = All;
