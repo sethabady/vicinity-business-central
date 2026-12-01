@@ -70,6 +70,12 @@ table 50109 "Vicinity Setup"
             Caption = 'Vicinity Drillback URL';
             DataClassification = ToBeClassified;
         }
+        field(130; "Item Template Code"; Code[20])
+        {
+            Caption = 'Item Template';
+            DataClassification = ToBeClassified;
+            TableRelation = "Item Templ.".Code;
+        }
     }
 
     keys
