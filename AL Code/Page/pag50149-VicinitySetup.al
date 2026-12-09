@@ -71,6 +71,25 @@ page 50149 "Vicinity Setup"
                     ApplicationArea = All;
                 }
             }
+            group("Manufacturing Integration")
+            {
+                field("WIP Item Template"; Rec."Item Template Code")
+                {
+                    ApplicationArea = All;
+                }
+                field("Weight Unit of Measure"; Rec."Weight Unit of Measure Code")
+                {
+                    ApplicationArea = All;
+                }
+                field("Volume Unit of Measure"; Rec."Volume Unit of Measure Code")
+                {
+                    ApplicationArea = All;
+                }
+                field("Each Unit of Measure"; Rec."Each Unit of Measure Code")
+                {
+                    ApplicationArea = All;
+                }
+            }
         }
     }
 

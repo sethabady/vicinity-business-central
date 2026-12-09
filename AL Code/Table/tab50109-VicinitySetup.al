@@ -70,6 +70,30 @@ table 50109 "Vicinity Setup"
             Caption = 'Vicinity Drillback URL';
             DataClassification = ToBeClassified;
         }
+        field(130; "Item Template Code"; Code[20])
+        {
+            Caption = 'Item Template';
+            DataClassification = ToBeClassified;
+            TableRelation = "Item Templ.".Code;
+        }
+        field(140; "Weight Unit of Measure Code"; Code[10])
+        {
+            Caption = 'Weight Unit of Measure';
+            DataClassification = ToBeClassified;
+            TableRelation = "Unit of Measure".Code;
+        }
+        field(150; "Volume Unit of Measure Code"; Code[10])
+        {
+            Caption = 'Volume Unit of Measure';
+            DataClassification = ToBeClassified;
+            TableRelation = "Unit of Measure".Code;
+        }
+        field(160; "Each Unit of Measure Code"; Code[10])
+        {
+            Caption = 'Each Unit of Measure';
+            DataClassification = ToBeClassified;
+            TableRelation = "Unit of Measure".Code;
+        }
     }
 
     keys
@@ -79,5 +103,4 @@ table 50109 "Vicinity Setup"
             Clustered = true;
         }
     }
-
 }
