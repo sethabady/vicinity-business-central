@@ -76,6 +76,24 @@ table 50109 "Vicinity Setup"
             DataClassification = ToBeClassified;
             TableRelation = "Item Templ.".Code;
         }
+        field(140; "Weight Unit of Measure Code"; Code[10])
+        {
+            Caption = 'Weight Unit of Measure';
+            DataClassification = ToBeClassified;
+            TableRelation = "Unit of Measure".Code;
+        }
+        field(150; "Volume Unit of Measure Code"; Code[10])
+        {
+            Caption = 'Volume Unit of Measure';
+            DataClassification = ToBeClassified;
+            TableRelation = "Unit of Measure".Code;
+        }
+        field(160; "Each Unit of Measure Code"; Code[10])
+        {
+            Caption = 'Each Unit of Measure';
+            DataClassification = ToBeClassified;
+            TableRelation = "Unit of Measure".Code;
+        }
     }
 
     keys
