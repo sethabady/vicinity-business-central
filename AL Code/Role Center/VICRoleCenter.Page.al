@@ -29,15 +29,13 @@ page 50422 VICRoleCenter
                 {
                     ApplicationArea = All;
                     Caption = 'Batch Entry';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(1));
+                    RunObject = codeunit "VIC Batch Entry Drillback";
                 }
                 Action(CreateBatches)
                 {
                     ApplicationArea = All;
                     Caption = 'Create Batches';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(2));
+                    RunObject = codeunit "VIC Create Batches Drillback";
                 }
                 Action(EndItemCompletions)
                 {
@@ -53,22 +51,19 @@ page 50422 VICRoleCenter
                 {
                     ApplicationArea = All;
                     Caption = 'Production Schedule';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(3));
+                    RunObject = codeunit "VIC Prod Schedule Drillback";
                 }
                 Action(ProductionCalendar)
                 {
                     ApplicationArea = All;
                     Caption = 'Production Calendar';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(4));
+                    RunObject = codeunit "VIC Prod Calendar Drillback";
                 }
                 Action(PlanningWorkbench)
                 {
                     ApplicationArea = All;
                     Caption = 'Planning Workbench';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(5));
+                    RunObject = codeunit "VIC Plan Workbench Drillback";
                 }
             }
             group(Quality)
@@ -78,15 +73,13 @@ page 50422 VICRoleCenter
                 {
                     ApplicationArea = All;
                     Caption = 'Quality Sample Entry';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(6));
+                    RunObject = codeunit "VIC Quality Sample Drillback";
                 }
                 Action(BatchQualityInquiry)
                 {
                     ApplicationArea = All;
                     Caption = 'Batch Quality Inquiry';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(7));
+                    RunObject = codeunit "VIC Batch Quality Drillback";
                 }
             }
             group(Inquiry)
@@ -95,15 +88,13 @@ page 50422 VICRoleCenter
                 {
                     ApplicationArea = All;                 
                     Caption = 'Lot Trace';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(8));
+                    RunObject = codeunit "VIC Lot Trce Inquiry Drillback";
                 }
                 Action(VicinityView)
                 {
                     ApplicationArea = All;
                     Caption = 'VicinityView';
-                    RunObject = page VICDoDrillbacks;
-                    RunPageView = WHERE("Drillback ID" = filter(0));
+                    RunObject = codeunit "VIC VicinityView Drillback";
                 }
             }
         }
@@ -114,8 +105,7 @@ page 50422 VICRoleCenter
             {
                 ApplicationArea = All;
                 Caption = 'Create Batches';
-                RunObject = page VICDoDrillbacks;
-                RunPageView = WHERE("Drillback ID" = filter(2));
+                RunObject = codeunit "VIC Create Batches Drillback";
             }
         }
     }
